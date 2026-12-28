@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength vs Cracking Time</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Password Strength vs Cracking Time</h1>
+  <p>A usual strength meter checks rules. An attacker tries common words first. Type a password to compare them.</p>
+  <p class="note">Everything runs in your browser. Nothing is sent anywhere. Do not type a password you really use.</p>
+  <input id="pw" type="text" placeholder="Try: Summer2025!  or  maple-river-kite-spoon" autocomplete="off">
+  <div class="cards">
+    <div class="card">
+      <h2>Strength meter</h2>
+      <p id="meter" class="big">-</p>
+      <ul id="rules"></ul>
+    </div>
+    <div class="card">
+      <h2>Attacker</h2>
+      <p id="time" class="big">-</p>
+      <p id="method"></p>
+    </div>
+  </div>
+  <p class="note">Speed assumed: one million guesses per second, about one CPU core. A fast attacker with graphics cards can be much faster.</p>
+  <script src="words.js"></script>
+  <script src="password.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
